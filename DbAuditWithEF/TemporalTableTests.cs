@@ -58,6 +58,22 @@ public class TemporalTableTests
     }
 
     [Fact]
+    public async Task PeriodColumnsAreUtc()
+    {
+        await using var dbContext = new TemporalContext();
+        var prod = new TemporalProduct() { Name = "Name" };
+        await dbContext.Products.AddAsync(prod);
+        await dbContext.SaveChangesAsync();
+
+        DateTime validFrom = await dbContext.Products
+            .Where(p => p.Id == prod.Id)
+            .Select(p => EF.Property<DateTime>(p, "ValidFrom"))
+            .SingleAsync();
+
+        Assert.InRange(validFrom, DateTime.UtcNow.AddMinutes(-5), DateTime.UtcNow.AddMinutes(5));
+    }
+
+    [Fact]
     public async Task DeleteKeepsLastVersionInHistory()
     {
         await using var dbContext = new TemporalContext();
