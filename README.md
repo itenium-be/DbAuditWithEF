@@ -49,3 +49,4 @@ The Ways
 - ByReflection: Totally avoid setting the properties manually by making them private and using reflection.
 - DatabaseTable: Keep changes in a separate table with a database trigger.
 - EFTable: Same but insert records with Entity Framework.
+- TemporalTable: Let SQL Server keep every row version with a system-versioned temporal table.

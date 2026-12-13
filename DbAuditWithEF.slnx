@@ -15,5 +15,6 @@
   <Project Path="DbAuditWithEF.DatabaseTrigger/DbAuditWithEF.DatabaseTrigger.csproj" />
   <Project Path="DbAuditWithEF.EFTable/DbAuditWithEF.EFTable.csproj" />
   <Project Path="DbAuditWithEF.ByInterceptor/DbAuditWithEF.ByInterceptor.csproj" />
+  <Project Path="DbAuditWithEF.TemporalTable/DbAuditWithEF.TemporalTable.csproj" />
   <Project Path="DbAuditWithEF.Utils/DbAuditWithEF.Utils.csproj" />
 </Solution>

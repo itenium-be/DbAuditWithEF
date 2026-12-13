@@ -50,7 +50,8 @@ jobs:
               CREATE DATABASE EfTable;
               CREATE DATABASE ByReflection;
               CREATE DATABASE ByEF;
-              CREATE DATABASE ByInterceptor;"
+              CREATE DATABASE ByInterceptor;
+              CREATE DATABASE TemporalTable;"
 
       - name: Run migrations
         run: |
@@ -60,6 +61,7 @@ jobs:
           dotnet ef database update --project DbAuditWithEF.ByReflection
           dotnet ef database update --project DbAuditWithEF.ByEF
           dotnet ef database update --project DbAuditWithEF.ByInterceptor
+          dotnet ef database update --project DbAuditWithEF.TemporalTable
 
       - name: Test
         run: dotnet test DbAuditWithEF.slnx --no-build --verbosity normal

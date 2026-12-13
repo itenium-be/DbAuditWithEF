@@ -21,6 +21,7 @@
     <ProjectReference Include="..\DbAuditWithEF.DatabaseTrigger\DbAuditWithEF.DatabaseTrigger.csproj" />
     <ProjectReference Include="..\DbAuditWithEF.EFTable\DbAuditWithEF.EFTable.csproj" />
     <ProjectReference Include="..\DbAuditWithEF.ByInterceptor\DbAuditWithEF.ByInterceptor.csproj" />
+    <ProjectReference Include="..\DbAuditWithEF.TemporalTable\DbAuditWithEF.TemporalTable.csproj" />
   </ItemGroup>
 
   <ItemGroup>
