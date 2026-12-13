@@ -14,6 +14,8 @@ end_of_line = crlf
 
 [*.cs]
 indent_size = 4
+# Sample code for a blog post: a CancellationToken on every await is noise
+dotnet_diagnostic.xUnit1051.severity = none
 
 [*.md]
 max_line_length = off
