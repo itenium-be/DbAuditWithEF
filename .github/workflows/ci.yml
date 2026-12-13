@@ -36,7 +36,7 @@ jobs:
         run: dotnet restore DbAuditWithEF.slnx
 
       - name: Install EF tools
-        run: dotnet tool install --global dotnet-ef
+        run: dotnet tool install --global dotnet-ef --version 10.*
 
       - name: Build
         run: dotnet build DbAuditWithEF.slnx --no-restore
